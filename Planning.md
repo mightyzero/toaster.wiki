@@ -3,7 +3,7 @@
   - Name: First/Middle/Last
   - Gender: Male/Female
   - Membership Type: New/Renewal/Reinstatement
-  - 
+
 - Agenda/Attendance
 
 
