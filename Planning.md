@@ -1,12 +1,27 @@
 ## Current Data Fields
 - Membership Application Forms
-  - Name: First/Middle/Last
-  - Gender: Male/Female
-  - Membership Type: New/Renewal/Reinstatement
-
+  - Membership Application Type (One of): New / Reinstated / Renewal
+  - Membership Application Term (Dates): Beginning / Ending
+  - Name (Strings): First / Middle / Last
+  - Gender (One of): Male / Female
+  - Email (Email): User Email
+  - Phone Numbers (List of Phone Numbers): Home / Mobile / Work
+  - Address (Strings): Mail Stop / Addr 1 / Addr 2 / City / State / Country (One of) / Zip
 - Agenda/Attendance
 
-
+## Planned Data Fields
+- Guest Membership Application:
+  - Name (Strings): First / Middle / Last
+  - Gender (One of): Male / Female
+  - Email (Emails): Email / Confirmation
+  - Password (Password): Password / Confirmation
+- Membership Application:
+  - [Implicit] Club ID
+  - Membership Application Type (One of): New / Reinstated / Renewal
+  - Membership Application Term (Dates): Beginning / Ending
+  - [Exclude If On File] Address (Strings): Mail Stop / Addr 1 / Addr 2 / City / State / Country (One of) / Zip
+  - [Exclude If On File] Phone Numbers (List of Phone Numbers): Home / Mobile / Work
+  - (considering...) Payment Information
 
 ## Phases of Membership
 - Membership Transition:
