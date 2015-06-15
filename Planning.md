@@ -36,10 +36,17 @@
 - Membership+/Officers
 - Post-Membership/Alumnus/Lapsed Members
 
-## Modules
-- Vertical Modules (Areas of Business)
-  - Attendance
-  - Mentorship
-- Horizontal Modules (Cross-cutting functions)
-  - Mailing List
-  - Metrics/Statistics
+## Architecture
+- Shared user database across clubs
+- Each club can potentially have their own database, configs, etc.
+- Default names, configs, etc. available, in case of recovery.
+- Add-on modules to fit club's needs:
+  - Vertical Modules (Areas of Business)
+    - Attendance
+    - Mentorship
+  - Horizontal Modules (Cross-cutting functions)
+    - Mailing List
+    - Metrics/Statistics
+
+## References
+http://guides.rubyonrails.org/association_basics.html
